@@ -1,0 +1,10 @@
+My RAG-ged poem
+===============
+
+LLMs make the stack,
+Embedding makes it crack.
+RAG is not a crag,
+I am not a brag... 
+
+NB: Not AI generated, and I own all the IP.
+Feels so good to get back to pen after so many years :)
